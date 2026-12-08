@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=4169E1&center=true&vCenter=true&width=620&lines=Spring+Boot+%7C+Docker+%7C+Kubernetes;Learning+DSA%2C+LLD+%26+System+Design;Building+scalable+backends;Open+to+work" alt="typing"/>
-</p>
+</p> 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/divyansh1502"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/></a>&nbsp;&nbsp;
